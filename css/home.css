@@ -35,7 +35,7 @@
   height: 0;
   overflow: hidden;
   transition: all 0.5s ease-in-out;
-  background: var(--primary-color);
+  background: var(--white-color);
 }
 
 .links {
@@ -88,7 +88,7 @@ a:hover {
   display: grid;
   gap: 5px;
   grid-template-columns: repeat(2, 2fr);
-  color: var(--primary-color);
+  color: var(--white-color);
   margin-top: 32px;
 }
 
@@ -133,7 +133,7 @@ a:hover {
 }
 
 .secton-container {
-  color: var(--primary-color);
+  color: var(--white-color);
   grid-column: span 2;
   margin: 32px 0 44.47px;
 }
@@ -163,7 +163,7 @@ a:hover {
 
 .explore-btn {
   border: none;
-  background: var(--primary-color);
+  background: var(--white-color);
   padding: 8px 20px;
   cursor: pointer;
   border-radius: 4px;
@@ -171,7 +171,7 @@ a:hover {
 
 .about-section {
   padding: 42px 0;
-  background: var(--primary-color);
+  background: var(--white-color);
 }
 
 .section-title {
@@ -224,7 +224,7 @@ a:hover {
 }
 
 .about-offer {
-  background: #fff3f3;
+  background: #e6e8dd;
   padding: 24px;
 }
 
@@ -483,7 +483,7 @@ a:hover {
   height: 40px;
   padding: 8px;
   gap: 8px;
-  color: var(--primary-color);
+  color: var(--white-color);
 }
 
 .active-btn {
@@ -494,7 +494,7 @@ a:hover {
   height: 40px;
   padding: 8px;
   gap: 8px;
-  color: var(--primary-color);
+  color: var(--white-color);
 }
 
 /* challeng section  */
@@ -508,7 +508,7 @@ a:hover {
 
 .challenge-section {
   background: #0f1412;
-  color: var(--primary-color);
+  color: var(--white-color);
   padding: 48px 0;
 }
 
@@ -545,7 +545,7 @@ a:hover {
 
 .solution-section {
   padding: 48px 0;
-  background: var(--primary-color);
+  background: var(--white-color);
 }
 
 .solution-container {
@@ -572,7 +572,7 @@ a:hover {
 
 .red-btn {
   background: linear-gradient(110deg, #930311 0%, #c70417 100%);
-  color: var(--primary-color);
+  color: var(--white-color);
   padding: 8px 20px;
   border: none;
   border-radius: 4px;
@@ -658,7 +658,7 @@ a:hover {
 /* infrastructure section  */
 
 .infrastructure-section {
-  background: #fff;
+  background: #f4f3ea;
   padding: 48px 0 8px;
 }
 
@@ -690,6 +690,14 @@ a:hover {
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
+}
+
+.overlay-1 {
+  background-color: #0f141266;
+  background-size: cover;
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .product-1 {
@@ -827,7 +835,7 @@ a:hover {
 
 .green-btn {
   background: #5e7a43;
-  color: var(--primary-color);
+  color: var(--white-color);
   padding: 8px 20px;
   border: none;
   border-radius: 4px;
