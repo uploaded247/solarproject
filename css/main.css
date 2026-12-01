@@ -1,22 +1,15 @@
-html {
-  scroll-behavior: smooth;
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: var(--font-family);
 }
 
-li {
-  list-style: none;
+html {
+  scroll-behavior: smooth;
 }
 
-a {
-  text-decoration: none;
-}
-
-img {
-  display: block;
-  width: 100%;
+:root {
+  --white-color: #fff;
+  --font-family: cormorantgaramond, serif;
 }
