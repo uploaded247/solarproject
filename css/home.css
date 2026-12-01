@@ -250,7 +250,7 @@ a:hover {
   padding-top: 64px;
 }
 
-.offer-description h2 {
+.offer-description p {
   padding-bottom: 24px;
   font-family: var(--font-family);
   font-size: 48px;
@@ -355,7 +355,7 @@ a:hover {
   gap: 2px;
 }
 
-.section-icon h1 {
+.section-icon h2 {
   font-family: var(--font-family);
   font-weight: 400;
   font-size: 13px;
@@ -692,7 +692,7 @@ a:hover {
   gap: 16px;
 }
 
-.product-image-1 {
+.product-1 {
   background-image: url('/images/infrastructure-1.jpg');
   background-repeat: no-repeat;
   background-position: center;
@@ -703,7 +703,7 @@ a:hover {
   justify-content: center;
 }
 
-.product-image-2 {
+.product-2 {
   background-image: url('/images/infrastructure-2.png');
   background-repeat: no-repeat;
   background-position: center;
@@ -714,7 +714,7 @@ a:hover {
   justify-content: center;
 }
 
-.product-image-3 {
+.product-3 {
   background-image: url('/images/infrastructure-3.jpg');
   background-repeat: no-repeat;
   background-position: center;
@@ -725,7 +725,7 @@ a:hover {
   justify-content: center;
 }
 
-.product-image-4 {
+.product-4 {
   background-image: url('/images/infrastructure-4.jpg');
   background-repeat: no-repeat;
   background-position: center;
