@@ -2,3 +2,80 @@
   padding-left: 20px;
   padding-right: 20px;
 }
+
+/* footer section  */
+
+.footer {
+  width: 100%;
+  background: repeating-linear-gradient(
+    135deg,
+    #52794c 0,
+    #52794c 75px,
+    #4d7447 75px,
+    #4d7447 150px
+  );
+  filter: contrast(1.05);
+  padding-bottom: 48px;
+}
+
+.border-4 {
+  border-left: 1px solid #fff9ee;
+  border-right: 1px solid #fff9ee;
+  width: 100%;
+  height: 84px;
+}
+
+.footer-container {
+  border: 1px solid #fff9ee;
+  color: #fff9ee;
+}
+
+.footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo img {
+  padding: 48px 31.25px;
+}
+
+.text {
+  color: #fff9ee;
+  padding-left: 0;
+}
+
+.footer-details {
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap: 48px;
+  padding-bottom: 48px;
+}
+
+.link-title {
+  padding-left: 7px;
+}
+
+.link-title h1 {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 130%;
+  padding-bottom: 12px;
+}
+
+.social-handle {
+  border: 1px solid #fff9ee;
+  color: #fff9ee;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.social-links {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  padding-top: 32px;
+}
