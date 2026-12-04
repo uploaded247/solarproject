@@ -1,0 +1,71 @@
+.hero-section-1 {
+  background: #e6e8dd;
+  padding: 24px 0 48px;
+}
+
+.contact-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 0 48px;
+}
+
+.contact-title h1 {
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 100%;
+  padding-bottom: 24px;
+}
+
+.contact-title p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -1%;
+}
+
+.form-details {
+  background: #f4f3ea;
+  padding: 20px;
+  border-radius: 4px;
+  gap: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+}
+
+.form input {
+  border: none;
+  background: none;
+  padding: 13px 0;
+  border-bottom: 2px solid #0f1412;
+}
+
+.form textarea {
+  border: none;
+  background: none;
+  padding: 13px 0;
+  border-bottom: 2px solid #0f1412;
+}
+
+.selection {
+  border: none;
+  background: none;
+  padding: 13px 0;
+  border-bottom: 2px solid #0f1412;
+}
+
+.form option {
+  background: #f4f3ea;
+}
+
+.form-btn {
+  width: 100%;
+}
