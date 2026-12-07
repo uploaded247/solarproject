@@ -79,3 +79,30 @@
   gap: 24px;
   padding-top: 32px;
 }
+
+@media (width >= 768px) {
+  .footer-flex {
+    display: flex;
+    gap: 412.51px;
+    padding: 120px 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer-details {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    padding-bottom: 0;
+  }
+
+  .social-handle {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+  }
+
+  .social-links {
+    padding-top: 0;
+  }
+}

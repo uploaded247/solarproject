@@ -85,7 +85,7 @@ li a {
   gap: 5px;
   grid-template-columns: repeat(2, 2fr);
   color: var(--white-color);
-  margin-top: 32px;
+  padding: 33px 0;
 }
 
 .image img {
@@ -128,6 +128,12 @@ li a {
   letter-spacing: -1%;
 }
 
+.solar-power {
+  grid-column: span 2;
+  display: flex;
+  gap: 20px;
+}
+
 .secton-container {
   color: var(--white-color);
   grid-column: span 2;
@@ -165,9 +171,13 @@ li a {
   border-radius: 4px;
 }
 
+.desktop {
+  display: none;
+}
+
 .about-section {
   padding: 42px 0;
-  background: var(--white-color);
+  background: #f4f3ea;
 }
 
 .section-title {
@@ -221,7 +231,7 @@ li a {
 
 .about-offer {
   background: #e6e8dd;
-  padding: 24px;
+  padding: 16px;
 }
 
 .offer-title {
@@ -334,7 +344,6 @@ li a {
   display: flex;
   padding: 100.5px 0 0;
   flex-direction: row;
-  justify-content: center;
   gap: 24px;
 }
 
@@ -368,7 +377,7 @@ li a {
 
 .benefit-section .info {
   display: flex;
-  padding: 72px 0 188px 128px;
+  padding: 72px 0 0 128px;
 }
 
 /* how it works section  */
@@ -468,7 +477,10 @@ li a {
 
 .switch {
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
+  align-items: center;
+  gap: 16px;
 }
 
 .switch-btn {
@@ -478,7 +490,7 @@ li a {
   width: 40px;
   height: 40px;
   padding: 8px;
-  gap: 8px;
+  gap: 16px;
   color: var(--white-color);
 }
 
@@ -489,7 +501,7 @@ li a {
   width: 40px;
   height: 40px;
   padding: 8px;
-  gap: 8px;
+  gap: 16px;
   color: var(--white-color);
 }
 
@@ -520,17 +532,17 @@ li a {
   font-size: 32px;
   line-height: 120%;
   letter-spacing: -1%;
-  padding: 16px 0 32px;
+  padding: 16px 0 0;
 }
 
-.challenge-text h3 {
+.challenge-mode h3 {
   font-weight: 500;
   font-size: 20px;
   line-height: 130%;
-  padding: 38px 0 12px;
+  padding: 16px 0 12px;
 }
 
-.challenge-text p {
+.challenge-mode p {
   font-weight: 400;
   font-size: 16px;
   line-height: 140%;
@@ -541,7 +553,7 @@ li a {
 
 .solution-section {
   padding: 48px 0;
-  background: var(--white-color);
+  background: #f4f3ea;
 }
 
 .solution-container {
@@ -593,8 +605,9 @@ li a {
 .solar-details h3 {
   font-weight: 400;
   font-size: 24px;
-  line-height: 120px;
+  line-height: 120%;
   letter-spacing: -1%;
+  padding: 16px 0 24px;
 }
 
 .solar-details p {
@@ -637,7 +650,7 @@ li a {
   align-items: center;
 }
 
-.story-description p {
+.story p {
   font-weight: 400;
   font-size: 16px;
   line-height: 140%;
@@ -824,7 +837,7 @@ li a {
 .green-btn {
   background: #5e7a43;
   color: var(--white-color);
-  padding: 8px 20px;
+  padding: 11px 20px;
   border: none;
   border-radius: 4px;
 }
@@ -864,4 +877,291 @@ li a {
   font-weight: 500;
   font-size: 18px;
   line-height: 130%;
+}
+
+.hidden-1 {
+  display: none;
+  gap: 16px;
+}
+
+@media (width >= 768px) {
+  .link-con {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    overflow: visible;
+    background: var(--white-color);
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 4px;
+    background-color: white;
+    width: 100%;
+    max-width: 732px;
+    margin: 0 auto;
+  }
+
+  .link {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .link a {
+    padding: 0;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .desktop {
+    display: block;
+  }
+
+  .explore-color {
+    background: none;
+    color: #fff;
+  }
+
+  .misson-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-cotainer {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+  }
+
+  .solar-power {
+    margin: 33px 0;
+    padding: 40px;
+    gap: 199px;
+  }
+
+  .secton-container {
+    grid-row: span 2;
+    width: 375px;
+    margin-right: 274px;
+    margin-top: 12px;
+    padding-top: 40px;
+  }
+
+  .border-5 {
+    border-left: 2px solid rgb(255 255 255/ 30%);
+  }
+
+  .power {
+    align-self: self-start;
+  }
+
+  .about-description {
+    width: 1224px;
+  }
+
+  .about-section {
+    padding-bottom: 118px;
+  }
+
+  .about-details {
+    padding: 120px 0 114.5px;
+  }
+
+  .about-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .about-upset {
+    margin-top: 88px;
+  }
+
+  .about-downset {
+    margin-bottom: 88px;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .benefit-section {
+    width: 667px;
+  }
+
+  .benefit-section .info {
+    display: flex;
+    width: 1062px;
+    justify-content: end;
+    padding: 150px 128px 188px 633px;
+  }
+
+  .border-2 {
+    height: 700px;
+  }
+
+  .benefit-flex {
+    padding: 200.5px 0 0;
+  }
+
+  .solution-container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: normal;
+    gap: 155px;
+  }
+
+  .hidden-1 {
+    display: block;
+    gap: 16px;
+  }
+
+  .about-offer {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+  }
+
+  .solutio-details {
+    width: 420px;
+  }
+
+  .challeng-img img {
+    width: 1140px;
+    height: 568px;
+  }
+
+  .challenge {
+    display: flex;
+    justify-content: left;
+    text-align: left;
+    gap: 56px;
+  }
+
+  .challenge-mode h3 {
+    padding-top: 0;
+  }
+
+  .challenge-text {
+    display: flex;
+    gap: 281px;
+    width: 1140px;
+  }
+
+  .story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-flex {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 188px;
+    padding-top: 16px;
+  }
+
+  .blog-display-container {
+    flex-direction: row;
+  }
+
+  .contact-details {
+    width: 831px;
+    margin: 0 auto;
+  }
+
+  .contact-subtitle p {
+    width: 100%;
+    max-width: 588px;
+    margin: 0 auto;
+  }
+
+  .curve-line {
+    border: none;
+  }
+
+  .step {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .production-details {
+    width: 864px;
+  }
+
+  .step-title {
+    width: 418px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+  }
+
+  .infrasruture-product-container {
+    grid-template-columns: repeat(6, 1fr);
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .product-1 {
+    width: 340px;
+    height: 446px;
+    grid-column: 5 / 6;
+    grid-row: 1 / 7;
+  }
+
+  .infrastruture-flex {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    width: 680px;
+    grid-column: 5 / 6;
+    grid-row: 1 / 7;
+  }
+
+  .production-summary {
+    width: 316px;
+  }
+
+  .production-summary p {
+    padding-top: 0;
+  }
+
+  .product-2 {
+    width: 340px;
+    height: 446px;
+    grid-column: 3 / 5;
+    grid-row: 9 / 15;
+  }
+
+  .product-3 {
+    width: 340px;
+    height: 446px;
+    grid-column: 5/ 7;
+    grid-row: 13 / 19;
+    display: flex;
+    justify-content: center;
+  }
+
+  .product-4 {
+    width: 340px;
+    height: 446px;
+    grid-column: 1 / 6;
+    grid-row: 17 / 23;
+  }
 }
