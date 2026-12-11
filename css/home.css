@@ -822,12 +822,13 @@ li a {
 }
 
 .blog-display {
-  width: 322px;
+  width: 300px;
 }
 
 .blog-img img {
-  width: 322px;
-  height: 306px;
+  width: 100%;
+  width: 300px;
+  height: 300px;
   border-radius: 4px;
 }
 
@@ -851,6 +852,7 @@ li a {
   padding: 11px 20px;
   border: none;
   border-radius: 4px;
+  cursor: pointer;
 }
 
 .btn-flex {
