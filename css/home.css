@@ -4,10 +4,12 @@
   background-position: center;
   background-size: cover;
   display: block;
+  color: #fff;
 }
 
 .overlay {
-  background: rgb(94 122 67/ 80%);
+  background-color: #5e7a431a;
+  background-image: url('/images/hero-noise.png');
   width: 100%;
   height: 100%;
   padding-top: 24px;
@@ -19,7 +21,7 @@
   align-items: center;
   padding: 12px;
   border-radius: 4px;
-  background-color: white;
+  background-color: #fff;
 }
 
 .nav-toggle {
@@ -63,7 +65,7 @@ li a {
 }
 
 .tittle h1 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-size: 56px;
   font-weight: 400;
 }
@@ -141,7 +143,7 @@ li a {
 }
 
 .secton-container h2 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 24px;
   line-height: 120%;
@@ -176,7 +178,7 @@ li a {
 }
 
 .about-section {
-  padding: 42px 0;
+  padding-bottom: 42px;
   background: #f4f3ea;
 }
 
@@ -190,7 +192,7 @@ li a {
 }
 
 .section-title h1 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 14px;
   line-height: 100%;
@@ -216,7 +218,7 @@ li a {
 
 .about-description {
   padding: 16px 0 24px;
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 32px;
   letter-spacing: -1%;
@@ -245,7 +247,7 @@ li a {
 }
 
 .offer-title h2 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -361,7 +363,7 @@ li a {
 }
 
 .section-icon h2 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 13px;
   line-height: 100%;
@@ -369,7 +371,7 @@ li a {
 }
 
 .benefit-header {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 56px;
   line-height: 100%;
@@ -395,7 +397,7 @@ li a {
 }
 
 .section-title .head {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 10px;
   line-height: 100%;
@@ -404,7 +406,7 @@ li a {
 }
 
 .production-details h2 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-size: 40px;
   line-height: 120%;
   letter-spacing: -1%;
@@ -452,7 +454,7 @@ li a {
 }
 
 .step-title h3 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-size: 24px;
   font-weight: bold;
   line-height: 130%;
@@ -528,6 +530,7 @@ li a {
 }
 
 .challenge-details h2 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 32px;
   line-height: 120%;
@@ -536,6 +539,7 @@ li a {
 }
 
 .challenge-mode h3 {
+  font-family: var(--heading-font);
   font-weight: 500;
   font-size: 20px;
   line-height: 130%;
@@ -564,6 +568,7 @@ li a {
 }
 
 .solution-text h2 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 32px;
   line-height: 120%;
@@ -603,6 +608,7 @@ li a {
 }
 
 .solar-details h3 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 24px;
   line-height: 120%;
@@ -626,6 +632,7 @@ li a {
 }
 
 .story-title h1 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 48px;
   line-height: 120%;
@@ -671,7 +678,7 @@ li a {
 }
 
 .section-title .head-1 {
-  font-family: var(--font-family);
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 9px;
   line-height: 100%;
@@ -680,6 +687,7 @@ li a {
 }
 
 .infrastructure-subtitle h2 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 32px;
   line-height: 120%;
@@ -746,6 +754,7 @@ li a {
 }
 
 .product-text {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 24px;
   line-height: 120%;
@@ -789,6 +798,7 @@ li a {
 }
 
 .blog-description h1 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 32px;
   line-height: 120%;
@@ -822,6 +832,7 @@ li a {
 }
 
 .blog-date h2 {
+  font-family: var(--heading-font);
   font-weight: 400;
   font-size: 16px;
   line-height: 140%;
@@ -854,8 +865,14 @@ li a {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  background-color: #e6e8dd;
-  padding: 58px 0 399px;
+  height: 826px;
+}
+
+.overlay-3 {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(230 232 221/ 70%);
+  padding: 152px;
 }
 
 .contact-details {
@@ -867,7 +884,9 @@ li a {
 }
 
 .contact-subtitle h1 {
+  font-family: var(--heading-font);
   font-weight: 400;
+  letter-spacing: -2%;
   font-size: 56px;
   line-height: 100%;
   padding: 16px 0;
@@ -1031,12 +1050,6 @@ li a {
     gap: 16px;
   }
 
-  .about-offer {
-    display: flex;
-    justify-content: space-between;
-    gap: 50px;
-  }
-
   .solutio-details {
     width: 420px;
   }
@@ -1051,6 +1064,7 @@ li a {
     justify-content: left;
     text-align: left;
     gap: 56px;
+    width: 680px;
   }
 
   .challenge-mode h3 {
@@ -1059,8 +1073,8 @@ li a {
 
   .challenge-text {
     display: flex;
+    justify-content: space-between;
     gap: 281px;
-    width: 1140px;
   }
 
   .story-grid {
@@ -1103,6 +1117,10 @@ li a {
 
   .production-details {
     width: 864px;
+  }
+
+  .production-details h2 {
+    text-align: left;
   }
 
   .step-title {
