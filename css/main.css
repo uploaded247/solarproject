@@ -12,4 +12,15 @@ html {
 :root {
   --white-color: #fff;
   --font-family: 'PP Neue Montreal', sans-serif;
+  --heading-font: 'Perfectly Nineties', georgia, serif;
+}
+
+@font-face {
+  font-family: 'Perfectly Nineties';
+  src:
+    url('/fonts/Perfectly-Nineties/Perfectly_Nineties.otf') format('otf'),
+    url('/fonts/Perfectly-Nineties/Perfectly_Nineties_Bold.otf') format('otf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }

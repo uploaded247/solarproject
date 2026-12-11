@@ -15,38 +15,45 @@
     <main class="hero-section">
       <div class="overlay">
         <div class="container">
-          <nav class="navbar">
-            <img src="/images/Logo-Container.png" alt="logo image" />
-            <button title="button" type="button" class="nav-toggle">
-              <svg
-                width="24"
-                height="21"
-                viewBox="0 0 24 21"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M22.333 18.667C22.8853 18.667 23.333 19.1147 23.333 19.667C23.3328 20.2191 22.8852 20.667 22.333 20.667H1C0.447823 20.667 0.000175153 20.2191 0 19.667C4.29176e-08 19.1147 0.447715 18.667 1 18.667H22.333ZM22.333 9.33301C22.8852 9.33301 23.3328 9.78087 23.333 10.333C23.333 10.8853 22.8853 11.333 22.333 11.333H1C0.447715 11.333 -4.29176e-08 10.8853 0 10.333C0.00017627 9.78087 0.447824 9.33301 1 9.33301H22.333ZM22.333 0C22.8853 5.43174e-08 23.333 0.447716 23.333 1C23.333 1.55228 22.8853 2 22.333 2H1C0.447715 2 -4.29176e-08 1.55228 0 1C4.29176e-08 0.447715 0.447715 -5.43175e-08 1 0H22.333Z"
-                  fill="#0F1412"
-                />
-              </svg>
-            </button>
-          </nav>
-          <div class="link-container">
-            <ul class="links">
-              <li>
-                <a href="#home" class="scroll-links">Home</a>
-              </li>
-              <li>
-                <a href="#about" class="scroll-links">About Us</a>
-              </li>
-              <li>
-                <a href="#production" class="scroll-links">product</a>
-              </li>
-              <li>
-                <a href="#services" class="scroll-links services">Services</a>
-              </li>
-            </ul>
+          <div class="nav">
+            <nav class="navbar">
+              <img src="/images/Logo-Container.png" alt="logo image" />
+              <button title="button" type="button" class="nav-toggle">
+                <svg
+                  width="24"
+                  height="21"
+                  viewBox="0 0 24 21"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M22.333 18.667C22.8853 18.667 23.333 19.1147 23.333 19.667C23.3328 20.2191 22.8852 20.667 22.333 20.667H1C0.447823 20.667 0.000175153 20.2191 0 19.667C4.29176e-08 19.1147 0.447715 18.667 1 18.667H22.333ZM22.333 9.33301C22.8852 9.33301 23.3328 9.78087 23.333 10.333C23.333 10.8853 22.8853 11.333 22.333 11.333H1C0.447715 11.333 -4.29176e-08 10.8853 0 10.333C0.00017627 9.78087 0.447824 9.33301 1 9.33301H22.333ZM22.333 0C22.8853 5.43174e-08 23.333 0.447716 23.333 1C23.333 1.55228 22.8853 2 22.333 2H1C0.447715 2 -4.29176e-08 1.55228 0 1C4.29176e-08 0.447715 0.447715 -5.43175e-08 1 0H22.333Z"
+                    fill="#0F1412"
+                  />
+                </svg>
+              </button>
+            </nav>
+            <div class="link-container link-con">
+              <ul class="links link">
+                <li>
+                  <a href="#home" class="scroll-links">Home</a>
+                </li>
+                <li>
+                  <a href="#about" class="scroll-links">About Us</a>
+                </li>
+                <li>
+                  <a href="#production" class="scroll-links">product</a>
+                </li>
+                <li>
+                  <a href="#services" class="scroll-links services">Services</a>
+                </li>
+              </ul>
+            </div>
+            <div class="green-btn desktop">
+              <a href="#blog" class="scroll-links">
+                <span class="explore-btn explore-color">Explore Products</span>
+              </a>
+            </div>
           </div>
 
           <article class="misson-content">
@@ -63,18 +70,22 @@
         <div class="border"></div>
 
         <div class="container product-cotainer">
-          <div class="product">
-            <div class="image">
-              <img src="/images/product-img-1.png" alt="product image" />
+          <div class="solar-power">
+            <div class="product">
+              <div class="image">
+                <img src="/images/product-img-1.png" alt="product image" />
+              </div>
+              <div>
+                <p>Battery stores surplus</p>
+              </div>
             </div>
-            <div>
-              <p>Battery stores surplus</p>
+            <div class="power">
+              <p class="generated">KWh generated</p>
+              <p class="generated-kilo">8.2kWh - 9.5kW</p>
             </div>
           </div>
-          <div class="power">
-            <p class="generated">KWh generated</p>
-            <p class="generated-kilo">8.2kWh - 9.5kW</p>
-          </div>
+
+          <div class="border-5"></div>
 
           <div class="secton-container">
             <h2>Solar power, secured</h2>
@@ -104,7 +115,7 @@
           </div>
         </div>
         <div class="about-grid">
-          <div class="about-offer">
+          <div class="about-offer about-downset">
             <div class="offer-title">
               <div class="bullet-img">
                 <img src="/images/Bullet-icon-image.png" alt="Bullet icon image" />
@@ -123,7 +134,7 @@
             </div>
           </div>
 
-          <div class="about-offer">
+          <div class="about-offer about-upset">
             <div class="offer-title">
               <div class="bullet-img">
                 <img src="/images/Bullet-icon-image.png" alt="Bullet icon image" />
@@ -142,7 +153,7 @@
             </div>
           </div>
 
-          <div class="about-offer">
+          <div class="about-offer about-downset">
             <div class="offer-title">
               <div class="bullet-img">
                 <img src="/images/Bullet-icon-image.png" alt="Bullet icon image" />
@@ -161,7 +172,7 @@
             </div>
           </div>
 
-          <div class="about-offer">
+          <div class="about-offer about-upset">
             <div class="offer-title">
               <div class="bullet-img">
                 <img src="/images/Bullet-icon-image.png" alt="Bullet icon image" />
@@ -212,7 +223,7 @@
               </p>
             </div>
 
-            <div class="benefit-section">
+            <div class="benefit-section hidden">
               <div class="benefit-flex">
                 <div class="section-icon">
                   <div class="border-3"></div>
@@ -229,7 +240,7 @@
 
     <!-- how it work  section  -->
     <section class="production-section">
-      <div class="container">
+      <div class="container step">
         <div class="production-details">
           <div class="section-title">
             <h1 class="head">HOW IT WORKS</h1>
@@ -239,9 +250,45 @@
             micro-power plant.
           </h2>
         </div>
+        <div class="switch hidden-1">
+          <button title="button" type="button" class="switch-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-left preview-icon"
+            >
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
+            </svg>
+          </button>
+          <button title="button" type="button" class="switch-btn active-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-right preview-icon"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
       </div>
       <div class="curve-section">
-        <div class="curve-line"></div>
+        <div class="curve-line curve"></div>
         <div class="moon-icon">
           <img src="/images/Step-Icon.png" alt="step icon" />
         </div>
@@ -258,7 +305,7 @@
           <div class="title-display-img">
             <img src="/images/solar-panel-1.png" alt="solar display" />
           </div>
-          <div class="switch">
+          <div class="switch hidden">
             <button title="button" type="button" class="switch-btn">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -314,11 +361,52 @@
             <img src="/images/Challenge-Image.png" alt=" challenges images" />
           </div>
           <div class="challenge-text">
-            <h3>Skyrocketing Utility Rates</h3>
-            <p>
-              Centralized energy providers continue to raise prices unpredictably, creating constant
-              financial pressure and uncontrollable monthly expenses.
-            </p>
+            <div class="challenge">
+              <p>01/04</p>
+              <div class="challenge-mode">
+                <h3>Skyrocketing Utility Rates</h3>
+                <p>
+                  Centralized energy providers continue to raise prices unpredictably, creating
+                  constant financial pressure and uncontrollable monthly expenses.
+                </p>
+              </div>
+            </div>
+            <div class="switch hidden-1">
+              <button title="button" type="button" class="switch-btn">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-left preview-icon"
+                >
+                  <path d="m12 19-7-7 7-7" />
+                  <path d="M19 12H5" />
+                </svg>
+              </button>
+              <button title="button" type="button" class="switch-btn active-btn">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-right preview-icon"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -346,7 +434,7 @@
 
           <div class="solution-description">
             <div class="about-offer">
-              <div class="solar-panel-img">
+              <div class="solar-panel-img hidden">
                 <img src="/images/solar-panel-03.png" alt="solar panel" />
               </div>
               <div class="solar-details">
@@ -357,9 +445,12 @@
                   centralized, fluctuating utility providers.
                 </p>
               </div>
+              <div class="solar-panel-img hidden-1">
+                <img src="/images/solar-panel-03.png" alt="solar panel" />
+              </div>
             </div>
             <div class="about-offer">
-              <div class="solar-panel-img">
+              <div class="solar-panel-img hidden">
                 <img src="/images/solar-panel-4.png" alt="solar panel" />
               </div>
               <div class="solar-details">
@@ -370,9 +461,12 @@
                   and neighborhood blackouts.
                 </p>
               </div>
+              <div class="solar-panel-img hidden-1">
+                <img src="/images/solar-panel-4.png" alt="solar panel" />
+              </div>
             </div>
             <div class="about-offer">
-              <div class="solar-panel-img">
+              <div class="solar-panel-img hidden">
                 <img src="/images/solar-panel-5.png" alt="solar panel" />
               </div>
               <div class="solar-details">
@@ -383,6 +477,9 @@
                   dividends and exclusive rewards.
                 </p>
               </div>
+              <div class="solar-panel-img hidden-1">
+                <img src="/images/solar-panel-5.png" alt="solar panel" />
+              </div>
             </div>
           </div>
         </div>
@@ -391,29 +488,35 @@
 
     <!-- story section  -->
     <section class="story-section">
-      <div class="container">
+      <div class="container story-grid">
         <div class="story-details">
           <div class="story-title">
             <h1>Seamless, Reliable Power That Outlasts the Setting Sun.</h1>
           </div>
           <div class="story-description">
             <div class="border-1"></div>
-            <div class="heading">
-              <div>
-                <img src="/images/Ellipse-7.png" alt="icon" />
+            <div class="story-flex">
+              <div class="heading">
+                <div>
+                  <img src="/images/Ellipse-7.png" alt="icon" />
+                </div>
+                <div class="text-icon">
+                  <h2>INFRASTRUCTURE</h2>
+                </div>
               </div>
-              <div class="text-icon">
-                <h2>INFRASTRUCTURE</h2>
+              <div class="story">
+                <p>
+                  Your intelligent battery system stores excess daylight energy, ensuring your home
+                  stays fully powered and completely protected all night long.
+                </p>
+                <div class="btn-container">
+                  <button title="button" type="button" class="contact-us green-btn">
+                    Contact Us
+                  </button>
+                </div>
               </div>
             </div>
-            <p>
-              Your intelligent battery system stores excess daylight energy, ensuring your home
-              stays fully powered and completely protected all night long.
-            </p>
           </div>
-        </div>
-        <div class="btn-container">
-          <button title="button" type="button" class="contact-us green-btn">Contact Us</button>
         </div>
       </div>
     </section>
@@ -430,9 +533,23 @@
           </div>
         </div>
         <div class="infrasruture-product-container">
-          <div class="product-1">
-            <div class="overlay-1">
-              <h3 class="product-text">High-Yield Solar Arrays</h3>
+          <div class="infrastruture-flex">
+            <div class="product-1">
+              <div class="overlay-1">
+                <h3 class="product-text">High-Yield Solar Arrays</h3>
+              </div>
+            </div>
+            <div class="production-summary hidden-1">
+              <p>
+                We deploy only high-grade equipment to power your home. Every component is
+                rigorously tested for durability and designed with a minimalist aesthetic—making
+                your shift to clean energy both efficient and beautiful.
+              </p>
+              <div class="btn-container">
+                <button title="button" type="button" class="view-product green-btn">
+                  View All Products
+                </button>
+              </div>
             </div>
           </div>
           <div class="product-2">
@@ -451,17 +568,17 @@
             </div>
           </div>
         </div>
-        <div class="production-summary">
+        <div class="production-summary hidden">
           <p>
             We deploy only high-grade equipment to power your home. Every component is rigorously
             tested for durability and designed with a minimalist aesthetic—making your shift to
             clean energy both efficient and beautiful.
           </p>
-        </div>
-        <div class="btn-container">
-          <button title="button" type="button" class="view-product green-btn">
-            View All Products
-          </button>
+          <div class="btn-container">
+            <button title="button" type="button" class="view-product green-btn">
+              View All Products
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -534,22 +651,24 @@
 
     <!-- contact section  -->
     <section class="contact-section">
-      <div class="container">
-        <div class="contact-details">
-          <div class="section-title">
-            <h1 class="head">TAKE ACTION</h1>
+      <div class="overlay-3">
+        <div class="container">
+          <div class="contact-details">
+            <div class="section-title">
+              <h1 class="head">TAKE ACTION</h1>
+            </div>
+            <div class="contact-subtitle">
+              <h1>Claim Your Independence.</h1>
+              <p>
+                Stop renting unpredictable power from an outdated grid. Secure your self-sustaining
+                microgrid today and start building equity in your own energy future.
+              </p>
+            </div>
           </div>
-          <div class="contact-subtitle">
-            <h1>Claim Your Independence.</h1>
-            <p>
-              Stop renting unpredictable power from an outdated grid. Secure your self-sustaining
-              microgrid today and start building equity in your own energy future.
-            </p>
-          </div>
-        </div>
-        <div class="btn-flex">
-          <div class="btn-container">
-            <button title="button" type="button" class="contact-us green-btn">Contact-Us</button>
+          <div class="btn-flex">
+            <div class="btn-container">
+              <button title="button" type="button" class="contact-us green-btn">Contact-Us</button>
+            </div>
           </div>
         </div>
       </div>
@@ -561,53 +680,56 @@
         <div class="container">
           <div class="border-4"></div>
           <div class="footer-container">
-            <div class="footer-logo">
-              <img src="/images/footer-Header.png" alt="" />
-            </div>
-            <div class="footer-details">
-              <div class="link-title">
-                <p>Main</p>
-                <ul class="links">
-                  <li>
-                    <a href="#home" class="scroll-links home text">Home</a>
-                  </li>
-                  <li>
-                    <a href="#about" class="scroll-links about text">About Us</a>
-                  </li>
-                  <li>
-                    <a href="#production" class="scroll-links production text">product</a>
-                  </li>
-                  <li>
-                    <a href="#services" class="scroll-links services text">Services</a>
-                  </li>
-                </ul>
+            <div class="footer-flex">
+              <div class="footer-logo">
+                <img src="/images/footer-Header.png" alt="" />
               </div>
+              <div class="footer-details">
+                <div class="link-title">
+                  <p>Main</p>
+                  <ul class="links">
+                    <li>
+                      <a href="#home" class="scroll-links home text">Home</a>
+                    </li>
+                    <li>
+                      <a href="#about" class="scroll-links about text">About Us</a>
+                    </li>
+                    <li>
+                      <a href="#production" class="scroll-links production text">product</a>
+                    </li>
+                    <li>
+                      <a href="#services" class="scroll-links services text">Services</a>
+                    </li>
+                  </ul>
+                </div>
 
-              <div class="link-title">
-                <p>Other</p>
-                <ul class="links">
-                  <li>
-                    <a href="#contact-us" class="scroll-links contact-us text">Contact Us</a>
-                    <a href="#blog" class="scroll-links blog text">Blog</a>
-                    <a href="#faq" class="scroll-links faq text">FAQ</a>
-                  </li>
-                </ul>
-              </div>
+                <div class="link-title">
+                  <p>Other</p>
+                  <ul class="links">
+                    <li>
+                      <a href="#contact-us" class="scroll-links contact-us text">Contact Us</a>
+                      <a href="#blog" class="scroll-links blog text">Blog</a>
+                      <a href="#faq" class="scroll-links faq text">FAQ</a>
+                    </li>
+                  </ul>
+                </div>
 
-              <div class="link-title">
-                <p>Utilities</p>
-                <ul class="links">
-                  <li>
-                    <a href="#error" class="scroll-links error text">404</a>
-                    <a href="#privacy" class="scroll-links privacy-policy text">Privacy Policy</a>
-                    <a href="#term-and-condition" class="scroll-links term-and-codition text"
-                      >Terms & Conditions</a
-                    >
-                    <a href="#style-guide" class="scroll-links style-guide text">Style Guide</a>
-                  </li>
-                </ul>
+                <div class="link-title">
+                  <p>Utilities</p>
+                  <ul class="links">
+                    <li>
+                      <a href="#error" class="scroll-links error text">404</a>
+                      <a href="#privacy" class="scroll-links privacy-policy text">Privacy Policy</a>
+                      <a href="#term-and-condition" class="scroll-links term-and-codition text"
+                        >Terms & Conditions</a
+                      >
+                      <a href="#style-guide" class="scroll-links style-guide text">Style Guide</a>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
+
             <div class="social-handle">
               <div class="copy-right">
                 <p>&copy; 2026 Solence. All Rights Reserved</p>
