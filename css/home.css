@@ -1,5 +1,5 @@
 .hero-section {
-  background-image: url('/images/26302324c5bf0c0674e952f6d94b24540beecf0b.png');
+  background-image: url('/images/hero-img.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -9,7 +9,7 @@
 
 .overlay {
   background-color: #5e7a431a;
-  background-image: url('/images/hero-noise.png');
+  background-image: url('/images/hero-noise.webp');
   width: 100%;
   height: 100%;
   padding-top: 24px;
