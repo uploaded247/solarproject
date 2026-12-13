@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deploy-preview-5--solar-project-2.netlify.app/sitemap.xml
