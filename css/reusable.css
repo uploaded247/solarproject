@@ -6,7 +6,7 @@
 /* footer section  */
 
 .footer {
-  background-image: url('/images/footer-frame.png');
+  background-image: url('/images/footer-frame.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -14,7 +14,7 @@
 }
 
 .overlay-2 {
-  background-image: url('/images/footer-noise.png');
+  background-image: url('/images/footer-noise.webp');
   padding-bottom: 48px;
 }
 
