@@ -1,5 +1,5 @@
 .hero-section {
-  background-image: url('/images/26302324c5bf0c0674e952f6d94b24540beecf0b.png');
+  background-image: url('/images/hero-img.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -9,7 +9,7 @@
 
 .overlay {
   background-color: #5e7a431a;
-  background-image: url('/images/hero-noise.png');
+  background-image: url('/images/hero-noise.webp');
   width: 100%;
   height: 100%;
   padding-top: 24px;
@@ -623,7 +623,7 @@ li a {
 }
 
 .story-section {
-  background-image: url('/images/1ad4072460c8ce53d4dc0402de6f99c2b0e65dd1.png');
+  background-image: url('/images/story-img.webp');
   background-repeat: no-repeat;
   background-color: #f4f3ea;
   background-position: center;
@@ -710,7 +710,7 @@ li a {
 }
 
 .product-1 {
-  background-image: url('/images/infrastructure-1.jpg');
+  background-image: url('/images/infrastructure-1.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -721,7 +721,7 @@ li a {
 }
 
 .product-2 {
-  background-image: url('/images/infrastructure-2.png');
+  background-image: url('/images/infrastructure-2.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -732,7 +732,7 @@ li a {
 }
 
 .product-3 {
-  background-image: url('/images/infrastructure-3.jpg');
+  background-image: url('/images/infrastructure-3.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -743,7 +743,7 @@ li a {
 }
 
 .product-4 {
-  background-image: url('/images/infrastructure-4.jpg');
+  background-image: url('/images/infrastructure-4.webp');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -867,7 +867,7 @@ li a {
 /* contact section  */
 
 .contact-section {
-  background-image: url('/images/contact-us-background.jpg');
+  background-image: url('/images/contact-us-background.webp');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
