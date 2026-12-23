@@ -12,3 +12,4 @@ navToggle.addEventListener('click', function () {
     linksContainer.style.height = 0;
   }
 });
+ 
